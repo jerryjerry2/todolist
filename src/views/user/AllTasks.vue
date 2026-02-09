@@ -120,7 +120,7 @@ import api from "@/API/api";
 import { computed, onMounted, ref, watch } from "vue";
 import BaseSelect from "@/components/base/BaseSelect.vue";
 import BaseTaskTable from "@/components/base/BaseTaskTable.vue";
-import DeleteConfirmModal from "@/components/Base/DeleteConfirmModal.vue";
+import DeleteConfirmModal from "@/components/base/DeleteConfirmModal.vue";
 
 import { useNoteStore } from "@/stores/note";
 

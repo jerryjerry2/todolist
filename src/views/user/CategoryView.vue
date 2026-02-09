@@ -119,7 +119,7 @@ import { computed, onMounted, ref, watch } from "vue";
 import { useRoute } from "vue-router";
 
 import BaseTaskTable from "@/components/base/BaseTaskTable.vue";
-import DeleteConfirmModal from "@/components/Base/DeleteConfirmModal.vue";
+import DeleteConfirmModal from "@/components/base/DeleteConfirmModal.vue";
 
 import TaskView from "@/views/user/Task/TaskView.vue";
 import TaskUpdate from "@/views/user/Task/TaskUpdate.vue";
